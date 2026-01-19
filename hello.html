@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #abc{
+            padding: 20px;
+            width: 50%;
+            border: 1px solid red;
+        }
+        input{
+            width: 50%;
+        }
+        .gen input{
+            width: auto;
+            margin-bottom: 12px;
+            margin-right: 10px;
+}
+        .lng input{
+             width: 12px;
+            display: flex;
+             margin-bottom: 10px;
+             margin-right: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <h2>Registration Form</h2>
+    <form id="abc">
+        <label for="Name">Name:</label><br>
+        <input type="text" id="Name" placeholder="Enter Name"><br><br>
+        <label for="password">Password:</label><br>
+        <input type="password" id="Password" placeholder="Enter Password"><br><br>
+        <label for="Email">Email:</label><br>
+        <input type="email" id="Email" placeholder="Enter your Mail"><br><br>                 
+        <label for="Date">Date:</label><br>
+        <input type="date" id="Date" placeholder="Choose Date"><br><br>
+        <label for="Gender">Gender:</label><br><br>
+        <div class="gen">
+            Male<input type="radio" name="gender" value="Male" required>
+            Female<input type="radio" name="gender" value="Female" >
+            Others<input type="radio" name="gender" value="Others">
+        </div>
+        <label for="Language">Language:</label><br><br>
+        <div class="lng">
+        Tamil<input type="checkbox" name="interest" required>
+        English<input type="checkbox" name="interest" >
+        Hindi<input type="checkbox" name="interest" >
+        </div>
+        <label>Address:</label> <textarea id="addr" placeholder="address"></textarea><br><br>
+        <label>Country:</label> <select id="country">
+            <option>Select Country</option>
+            <option>India</option>
+            <option>USA</option>
+            <option>UK</option>
+        </select><br><br>
+        <input type="checkbox" id="check">I accept terms and conditions<br><br>
+        <button type="button" onclick="submit()">Submit</button>
+    </form>
+
+    
+</body>
+</html>
